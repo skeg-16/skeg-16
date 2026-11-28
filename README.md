@@ -244,7 +244,9 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 <div align="center">
 
-[![Spotify Recently Played](https://spotify-recently-played-readme.vercel.app/api?user=313yvdam4tmxx53ypd7gwvxfkt7i)](https://spotify-recently-played-readme.vercel.app/api?user=313yvdam4tmxx53ypd7gwvxfkt7i)
+<img src="./jukebox-top.svg" width="560" alt="Jukebox: now playing"/><br/>
+<a href="https://open.spotify.com/user/313yvdam4tmxx53ypd7gwvxfkt7i"><img src="https://spotify-recently-played-readme.vercel.app/api?user=313yvdam4tmxx53ypd7gwvxfkt7i&width=560&unique=true" width="560" alt="Spotify recently played"/></a><br/>
+<img src="./jukebox-bottom.svg" width="560" alt="Insert coin, select track"/>
 
 </div>
 
