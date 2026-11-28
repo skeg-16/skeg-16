@@ -22,10 +22,16 @@
 
 </div>
 
-<table border="0" cellspacing="0" cellpadding="10">
-<tr>
+<div align="center">
 
-<td width="55%" valign="top">
+<img src="./about-screen.svg" width="100%" alt="Character select: Shawn Kieffer Goyena, Full-Stack Developer from Manila"/>
+
+</div>
+
+<details>
+<summary><b>▶ Read the story as plain text</b></summary>
+
+<br/>
 
 # I DON'T JUST WRITE CODE.<br/>I CHASE THE **"WHY."**
 
@@ -39,24 +45,7 @@ Off-screen, I wear a few more hats: **Chief Marketing Officer** at Otter Softwar
 
 I'm not chasing lines of code. I'm chasing the moment an idea turns into something someone can click, use, and trust.
 
-</td>
-
-<td width="45%" valign="top">
-
-<div align="center">
-
-<img src="./githubpic.jpg" width="280" alt="Shawn Kieffer Goyena"/>
-
-<br/>
-
-<img src="./player-card.svg" width="100%" alt="Player 1 card"/>
-
-</div>
-
-</td>
-
-</tr>
-</table>
+</details>
 
 <div align="center">
 
