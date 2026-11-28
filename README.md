@@ -244,7 +244,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 <div align="center">
 
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=313yvdam4tmxx53ypd7gwvxfkt7i)
+[![Spotify Recently Played](https://spotify-recently-played-readme.vercel.app/api?user=313yvdam4tmxx53ypd7gwvxfkt7i)](https://spotify-recently-played-readme.vercel.app/api?user=313yvdam4tmxx53ypd7gwvxfkt7i)
 
 </div>
 
@@ -252,27 +252,25 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 <div align="center">
 
-### LET'S BUILD SOMETHING WORTH REMEMBERING.
-
-If you've read this far — thank you. Genuinely open to collaborations, freelance work, and conversations with people who care about the *why* as much as the *how*.
-
-[![Facebook](https://img.shields.io/badge/Facebook-0d0b26?style=for-the-badge&logo=facebook&logoColor=00f0ff)](https://facebook.com/g.shawnkieffergoyena)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0b26?style=for-the-badge&logo=linkedin&logoColor=00f0ff)](https://linkedin.com/in/shawn-kieffer-goyena-csswb-574866275)
-[![GitHub](https://img.shields.io/badge/GitHub-0d0b26?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/skeg-16)
-
-[![Instagram](https://img.shields.io/badge/Instagram-0d0b26?style=for-the-badge&logo=instagram&logoColor=ff2e97)](YOUR_INSTAGRAM_URL_HERE)
-[![TikTok](https://img.shields.io/badge/TikTok-0d0b26?style=for-the-badge&logo=tiktok&logoColor=ff2e97)](YOUR_TIKTOK_URL_HERE)
-[![Facebook Page](https://img.shields.io/badge/Facebook_Page-0d0b26?style=for-the-badge&logo=facebook&logoColor=ff2e97)](YOUR_FB_PAGE_URL_HERE)
+<img src="./connect-hero.svg" width="100%" alt="Multiplayer mode: let's build something worth remembering"/>
 
 <br/>
 
-**"The best systems are invisible — they just make people's lives easier."**
+<a href="https://facebook.com/g.shawnkieffergoyena"><img src="./btn-facebook.svg" width="260" alt="Facebook"/></a>
+<a href="https://linkedin.com/in/shawn-kieffer-goyena-csswb-574866275"><img src="./btn-linkedin.svg" width="260" alt="LinkedIn"/></a>
+<a href="https://github.com/skeg-16"><img src="./btn-github.svg" width="260" alt="GitHub"/></a>
+<br/>
+<a href="YOUR_INSTAGRAM_URL_HERE"><img src="./btn-instagram.svg" width="260" alt="Instagram"/></a>
+<a href="YOUR_TIKTOK_URL_HERE"><img src="./btn-tiktok.svg" width="260" alt="TikTok"/></a>
+<a href="YOUR_FB_PAGE_URL_HERE"><img src="./btn-fbpage.svg" width="260" alt="Facebook Page"/></a>
 
-<sub>◈ SKEG-16 · Software with purpose. Systems with character.</sub>
+<br/><br/>
 
-&nbsp;·&nbsp;
+<img src="./tip.svg" width="100%" alt="Loading tip: the best systems are invisible, they just make people's lives easier"/>
 
-<sub>[↑ back to top](#)</sub>
+<br/>
+
+<a href="#"><img src="./btn-top.svg" width="200" alt="Back to top"/></a>
 
 </div>
 
