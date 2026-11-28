@@ -1,4 +1,3 @@
-[README (6).md](https://github.com/user-attachments/files/35550041/README.6.md)
 <div align="center">
   <img src="./header.svg" width="100%" alt="SKEG-16"/>
 </div>
@@ -50,14 +49,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 <br/>
 
-`▶ PLAYER 1`
-
-### SHAWN KIEFFER GOYENA
-
-**Full-Stack Developer**
-*Manila, Philippines*
-
-`Software` · `Business` · `Creativity`
+<img src="./player-card.svg" width="100%" alt="Player 1 card"/>
 
 </div>
 
@@ -68,9 +60,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 <div align="center">
 
-> **A developer who only writes code builds features.**
-> **A developer who understands the problem builds something people actually need.**
-> **I'm trying to be the second kind.**
+<img src="./quote.svg" width="100%" alt="Player 1 says"/>
 
 </div>
 
@@ -78,13 +68,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 <div align="center">
 
-| BUTTON | ACTION | MEANING |
-|:---:|:---:|:---|
-| **A** | **UNDERSTAND** | *every build starts with the right question.* |
-| **B** | **BUILD** | *an idea means nothing until it runs.* |
-| **X** | **BREAK** | *if it survives without breaking, I haven't tested enough.* |
-| **Y** | **REFINE** | *version one is a draft, not a destination.* |
-| **START** | **CONNECT** | *tech is only as good as the people it serves.* |
+<img src="./controls.svg" width="100%" alt="Controls: how I think"/>
 
 ![Computer Science](https://img.shields.io/badge/Computer%20Science-6d28d9?style=for-the-badge&labelColor=07071a)
 ![SaaS](https://img.shields.io/badge/SaaS-ff2e97?style=for-the-badge&labelColor=07071a)
@@ -100,13 +84,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 ### FROM IDEA → SYSTEM → PRODUCT
 
-| LVL | AREA | WHAT IT MEANS |
-|:---:|:---|:---|
-| **01** | **Software** | Full-stack applications, SaaS platforms & custom systems |
-| **02** | **Architecture** | Databases, system design & scalable foundations |
-| **03** | **Product** | Turning technical ideas into useful experiences |
-| **04** | **Business** | Finance, marketing, positioning & user engagement |
-| **05** | **Experimentation** | Programming languages, new ideas & "what if?" projects |
+<img src="./skills.svg" width="100%" alt="Skill tree"/>
 
 </div>
 
@@ -218,43 +196,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 <div align="center">
 
-### `STATUS: BUILDING`
-
-<table border="0" cellspacing="0" cellpadding="12">
-<tr>
-
-<td width="25%" align="center">
-
-**BUILDING**
-SaaS ideas & practical systems
-
-</td>
-
-<td width="25%" align="center">
-
-**LEARNING**
-Full-stack development & architecture
-
-</td>
-
-<td width="25%" align="center">
-
-**EXPLORING**
-Software × Finance × Business
-
-</td>
-
-<td width="25%" align="center">
-
-**CHASING**
-Ideas worth shipping
-
-</td>
-
-</tr>
-</table>
-
-`XP ████████████████████░░░░` **always improving**
+<img src="./status.svg" width="100%" alt="Status: building"/>
 
 </div>
 
@@ -262,11 +204,7 @@ Ideas worth shipping
 
 <div align="center">
 
-> **Think → Design → Build → Break → Improve**
-
-![Peak Time](https://img.shields.io/badge/PEAK%20TIME-DAYTIME-6d28d9?style=for-the-badge&labelColor=07071a)
-![Most Productive](https://img.shields.io/badge/MOST%20PRODUCTIVE-MONDAY-00b8c4?style=for-the-badge&labelColor=07071a)
-![Mindset](https://img.shields.io/badge/MINDSET-BUILD%20WITH%20PURPOSE-ff2e97?style=for-the-badge&labelColor=07071a)
+<img src="./rhythm.svg" width="100%" alt="Game loop and rhythm"/>
 
 </div>
 
@@ -274,13 +212,7 @@ Ideas worth shipping
 
 <div align="center">
 
-| | |
-|:---|:---|
-| **Based in** | Manila, Philippines 🇵🇭 |
-| **Currently reading** | Whatever explains the bug I'm stuck on |
-| **Debugging fuel** | Coffee, then more coffee |
-| **Will happily talk your ear off about** | Why a good product beats good code |
-| **Side quest** | Making CHUNGUS actually Turing-complete |
+<img src="./secret.svg" width="100%" alt="Secret level"/>
 
 </div>
 
