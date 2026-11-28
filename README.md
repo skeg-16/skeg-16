@@ -1,10 +1,11 @@
+[README (6).md](https://github.com/user-attachments/files/35550041/README.6.md)
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="SKEG-16"/>
+  <img src="./header.svg" width="100%" alt="SKEG-16"/>
 </div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=12&pause=2000&color=00F0FF&center=true&vCenter=true&width=760&height=34&lines=Full-Stack+Developer+%7C+Manila%2C+PH;Software+%C3%97+Business+%C3%97+Creativity;Building+products+that+people+actually+use" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=2000&color=00F0FF&center=true&vCenter=true&width=760&height=34&lines=Full-Stack+Developer+%7C+Manila%2C+PH;Software+%C3%97+Business+%C3%97+Creativity;Building+products+that+people+actually+use" alt="Typing SVG"/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=skeg-16&color=9b5cff&style=for-the-badge&label=VIEWS&labelColor=07071a)
 ![Followers](https://img.shields.io/github/followers/skeg-16?style=for-the-badge&color=ff2e97&labelColor=07071a&label=FOLLOWERS)
@@ -12,7 +13,7 @@
 
 </div>
 
-<img src="./assets/stage-01.svg" width="100%" alt="Stage 01: About Me"/>
+<img src="./stage-01.svg" width="100%" alt="Stage 01: About Me"/>
 
 <div align="center">
 
@@ -73,7 +74,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 </div>
 
-<img src="./assets/stage-02.svg" width="100%" alt="Stage 02: How I Think"/>
+<img src="./stage-02.svg" width="100%" alt="Stage 02: How I Think"/>
 
 <div align="center">
 
@@ -93,7 +94,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 </div>
 
-<img src="./assets/stage-03.svg" width="100%" alt="Stage 03: What I Build"/>
+<img src="./stage-03.svg" width="100%" alt="Stage 03: What I Build"/>
 
 <div align="center">
 
@@ -109,14 +110,14 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 </div>
 
-<img src="./assets/stage-04.svg" width="100%" alt="Stage 04: Featured Projects"/>
+<img src="./stage-04.svg" width="100%" alt="Stage 04: Featured Projects"/>
 
 <table border="0" cellspacing="0" cellpadding="12">
 <tr>
 
 <td width="50%" valign="top">
 
-<a href="YOUR_OTTERMART_REPO_URL_HERE"><img src="./assets/game-01.svg" width="100%" alt="Ottermart"/></a>
+<a href="YOUR_OTTERMART_REPO_URL_HERE"><img src="./game-01.svg" width="100%" alt="Ottermart"/></a>
 
 Ottermart is where students buy, sell, and hustle within their own campus community — a dedicated space for student-run businesses to actually reach the people around them, instead of getting lost on random Facebook groups.
 
@@ -128,7 +129,7 @@ Ottermart is where students buy, sell, and hustle within their own campus commun
 
 <td width="50%" valign="top">
 
-<a href="YOUR_NBI_QUEUE_REPO_URL_HERE"><img src="./assets/game-02.svg" width="100%" alt="NBI Queue Management System"/></a>
+<a href="YOUR_NBI_QUEUE_REPO_URL_HERE"><img src="./game-02.svg" width="100%" alt="NBI Queue Management System"/></a>
 
 Built to cut down real-world waiting and confusion by digitizing queue tracking — turning a manual, chaotic process into something structured and predictable.
 
@@ -143,7 +144,7 @@ Built to cut down real-world waiting and confusion by digitizing queue tracking 
 
 <td width="50%" valign="top">
 
-<a href="YOUR_OTTERDIGITALS_REPO_URL_HERE"><img src="./assets/game-03.svg" width="100%" alt="Otter Digitals"/></a>
+<a href="YOUR_OTTERDIGITALS_REPO_URL_HERE"><img src="./game-03.svg" width="100%" alt="Otter Digitals"/></a>
 
 A PDF toolkit built to do what the big-name tools do (and more), minus the constant upsells. Premium features, free access — because good utility software shouldn't be locked behind a subscription.
 
@@ -155,7 +156,7 @@ A PDF toolkit built to do what the big-name tools do (and more), minus the const
 
 <td width="50%" valign="top">
 
-<a href="YOUR_CHUNGUS_REPO_URL_HERE"><img src="./assets/game-04.svg" width="100%" alt="CHUNGUS"/></a>
+<a href="YOUR_CHUNGUS_REPO_URL_HERE"><img src="./game-04.svg" width="100%" alt="CHUNGUS"/></a>
 
 Instead of just using languages other people designed, CHUNGUS was born from wanting to know what's actually happening under the hood: parsing, syntax design, and how a line of code becomes something a machine understands.
 
@@ -174,7 +175,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./assets/stage-05.svg" width="100%" alt="Stage 05: Tech Stack"/>
+<img src="./stage-05.svg" width="100%" alt="Stage 05: Tech Stack"/>
 
 <div align="center">
 
@@ -188,7 +189,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./assets/stage-06.svg" width="100%" alt="Stage 06: GitHub Activity"/>
+<img src="./stage-06.svg" width="100%" alt="Stage 06: GitHub Activity"/>
 
 <div align="center">
 
@@ -199,7 +200,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./assets/stage-07.svg" width="100%" alt="Stage 07: Contributions"/>
+<img src="./stage-07.svg" width="100%" alt="Stage 07: Contributions"/>
 
 <div align="center">
 
@@ -213,7 +214,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./assets/stage-08.svg" width="100%" alt="Stage 08: Currently"/>
+<img src="./stage-08.svg" width="100%" alt="Stage 08: Currently"/>
 
 <div align="center">
 
@@ -257,7 +258,7 @@ Ideas worth shipping
 
 </div>
 
-<img src="./assets/stage-09.svg" width="100%" alt="Stage 09: Developer Rhythm"/>
+<img src="./stage-09.svg" width="100%" alt="Stage 09: Developer Rhythm"/>
 
 <div align="center">
 
@@ -269,7 +270,7 @@ Ideas worth shipping
 
 </div>
 
-<img src="./assets/stage-10.svg" width="100%" alt="Stage 10: Beyond the Code"/>
+<img src="./stage-10.svg" width="100%" alt="Stage 10: Beyond the Code"/>
 
 <div align="center">
 
@@ -283,7 +284,7 @@ Ideas worth shipping
 
 </div>
 
-<img src="./assets/stage-11.svg" width="100%" alt="Stage 11: Now Playing"/>
+<img src="./stage-11.svg" width="100%" alt="Stage 11: Now Playing"/>
 
 <div align="center">
 
@@ -291,7 +292,7 @@ Ideas worth shipping
 
 </div>
 
-<img src="./assets/stage-12.svg" width="100%" alt="Stage 12: Connect"/>
+<img src="./stage-12.svg" width="100%" alt="Stage 12: Connect"/>
 
 <div align="center">
 
@@ -321,6 +322,6 @@ If you've read this far — thank you. Genuinely open to collaborations, freelan
 
 <div align="center">
 
-<img src="./assets/footer.svg" width="100%" alt="Continue? Thanks for playing"/>
+<img src="./footer.svg" width="100%" alt="Continue? Thanks for playing"/>
 
 </div>
