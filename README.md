@@ -53,7 +53,42 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 </div>
 
-<img src="./stage-02.svg" width="100%" alt="Stage 02: How I Think"/>
+<img src="./stage-02.svg" width="100%" alt="Stage 02: Positions Held"/>
+
+<div align="center">
+
+<img src="./positions.svg" width="100%" alt="Career quest log: executive, cybersecurity, marketing and campus leadership roles"/>
+
+</div>
+
+<details>
+<summary><b>▶ Read the positions as plain text</b></summary>
+
+<br/>
+
+**Executive & Startup Leadership**
+- Co-Founder & Chief Marketing Officer (CMO): Otter Software Systems (O.S.S.)
+- Freelance Web Developer: Kief-It-Up Dev
+
+**Cybersecurity, Technical & IT Credentials**
+- Technical Intelligence Volunteer: National Bureau of Investigation (NBI)
+- Cybercrime Division Volunteer: National Bureau of Investigation (NBI)
+- Former Web Developer Intern: Payreto Services Inc.
+- TESDA Computer Systems Servicing (NC II)
+
+**Marketing, Branding & Business Operations**
+- Senior Financial Wealth Planner: FWD Life Philippines (Recognized as Top 3 Agency Builder at One Zenith Branch)
+- Former Recruitment Branding Intern: Payreto Services Inc.
+- Social Media Manager & Digital Lead Generator: MRKR Cellphone and Repair / MRKR TechFix
+
+**Campus Leadership & Community Affiliations**
+- Public Relations Officer (PRO): PLM College of Information Systems and Technology Management (CISTM) Student Council
+- Former PRO & Caption Lead: PLM Computer Science Society (CSS)
+- Former STech Liaison Officer: Adamson Red Cross Youth Council
+
+</details>
+
+<img src="./stage-03.svg" width="100%" alt="Stage 03: How I Think"/>
 
 <div align="center">
 
@@ -67,7 +102,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 </div>
 
-<img src="./stage-03.svg" width="100%" alt="Stage 03: What I Build"/>
+<img src="./stage-04.svg" width="100%" alt="Stage 04: What I Build"/>
 
 <div align="center">
 
@@ -77,7 +112,7 @@ I'm not chasing lines of code. I'm chasing the moment an idea turns into somethi
 
 </div>
 
-<img src="./stage-04.svg" width="100%" alt="Stage 04: Featured Projects"/>
+<img src="./stage-05.svg" width="100%" alt="Stage 05: Featured Projects"/>
 
 <table border="0" cellspacing="0" cellpadding="12">
 <tr>
@@ -142,7 +177,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-05.svg" width="100%" alt="Stage 05: Tech Stack"/>
+<img src="./stage-06.svg" width="100%" alt="Stage 06: Tech Stack"/>
 
 <div align="center">
 
@@ -156,7 +191,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-06.svg" width="100%" alt="Stage 06: GitHub Activity"/>
+<img src="./stage-07.svg" width="100%" alt="Stage 07: GitHub Activity"/>
 
 <div align="center">
 
@@ -167,7 +202,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-07.svg" width="100%" alt="Stage 07: Contributions"/>
+<img src="./stage-08.svg" width="100%" alt="Stage 08: Contributions"/>
 
 <div align="center">
 
@@ -181,7 +216,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-08.svg" width="100%" alt="Stage 08: Currently"/>
+<img src="./stage-09.svg" width="100%" alt="Stage 09: Currently"/>
 
 <div align="center">
 
@@ -189,7 +224,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-09.svg" width="100%" alt="Stage 09: Developer Rhythm"/>
+<img src="./stage-10.svg" width="100%" alt="Stage 10: Developer Rhythm"/>
 
 <div align="center">
 
@@ -197,7 +232,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-10.svg" width="100%" alt="Stage 10: Beyond the Code"/>
+<img src="./stage-11.svg" width="100%" alt="Stage 11: Beyond the Code"/>
 
 <div align="center">
 
@@ -205,7 +240,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-11.svg" width="100%" alt="Stage 11: Now Playing"/>
+<img src="./stage-12.svg" width="100%" alt="Stage 12: Now Playing"/>
 
 <div align="center">
 
@@ -213,7 +248,7 @@ Instead of just using languages other people designed, CHUNGUS was born from wan
 
 </div>
 
-<img src="./stage-12.svg" width="100%" alt="Stage 12: Connect"/>
+<img src="./stage-13.svg" width="100%" alt="Stage 13: Connect"/>
 
 <div align="center">
 
